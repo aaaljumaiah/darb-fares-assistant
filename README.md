@@ -6,7 +6,7 @@ citations, decides refund eligibility **in code** from the trip status and polic
 hands anything it cannot settle to a member of staff.
 
 Case: **A (fares and refunds).**
-Official SDAIA AE-203 materials and data: <https://github.com/SDAIAAcademy/ae-203>
+Official SDAIA AE-203 materials and data:[ <https://github.com/SDAIAAcademy/ae-203>](https://forms.gle/rhCyrL33AKuw7azm9)
 
 ## Run it
 
